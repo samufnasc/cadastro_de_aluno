@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro da Turma</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 20px; background: #f4f4f9; }
+        h2 { color: #333; }
+        form { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        .campo { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { background: #008184; color: white; border: none; padding: 10px 15px; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        button:hover { background: #005c5e; }
+        table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background: #1e293b; color: white; }
+    </style>
+</head>
+<body>
+
+    <h2>Cadastrar Aluno na Turma</h2>
+    
+    <form id="form-cadastro">
+        <div class="campo">
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" required placeholder="Ex: João Silva">
+        </div>
+        <div class="campo">
+            <label for="matricula">Matrícula / ID:</label>
+            <input type="text" id="matricula" required placeholder="Ex: 2026XYZ">
+        </div>
+        <button type="submit">Cadastrar Aluno</button>
+    </form>
+
+    <h2>Lista de Alunos</h2>
+    <table id="tabela-alunos">
+        <thead>
+            <tr>
+                <th>Matrícula</th>
+                <th>Nome</th>
+            </tr>
+        </thead>
+        <tbody>
+            </tbody>
+    </table>
+
+    <script src="js/cadastro.js"></script>
+</body>
+</html>
